@@ -3,9 +3,9 @@ namespace Sayi_Tahmin_Etme_Oyunu
     public partial class Form1 : Form
     {
         int sayi;
-        int tahmin;
+        byte tahmin;
         string soru0, soru1;
-        int s = 5, t = 3,a=2;
+        byte s = 5, t = 3,a=2;
         
         public Form1()
         {
@@ -41,7 +41,7 @@ namespace Sayi_Tahmin_Etme_Oyunu
 
         private void tahmin_Button_Click(object sender, EventArgs e)
         {
-            int int_tahmin = Convert.ToInt32(tahmin_textBox.Text);
+            byte int_tahmin = Convert.ToByte(tahmin_textBox.Text);
 
             if (a == 0 && int_tahmin !=sayi)
             {
@@ -73,8 +73,8 @@ namespace Sayi_Tahmin_Etme_Oyunu
 
         private void Sor_Button_Click(object sender, EventArgs e)
         {
-            
-            int x = Convert.ToInt32(x_y.Text);
+
+            byte x = Convert.ToByte(x_y.Text);
 
             if (listBox1.SelectedItem == soru0 && s!=0)
             {
