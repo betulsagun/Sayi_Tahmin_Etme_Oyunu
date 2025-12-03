@@ -49,7 +49,7 @@ namespace Sayi_Tahmin_Etme_Oyunu
                 MessageBox.Show($"Tahmin hakkınız bitti, oyun sona erdi.\nBilgisayarın tuttuğu sayı : {sayi}");
             }
 
-            else if (int_tahmin > 100 || int_tahmin < 0)
+            else if ((int_tahmin > 100 || int_tahmin < 0) && int_tahmin!=sayi)
                 label3.Text = "Lütfen 0 ile 100 arasında bir sayı girin!";
 
             else if ((int_tahmin <= 100 || int_tahmin >= 0 ) && int_tahmin != sayi && a > 0)
@@ -59,7 +59,7 @@ namespace Sayi_Tahmin_Etme_Oyunu
                 --t;
             }
 
-            else if (int_tahmin == sayi)
+            else if (int_tahmin == sayi )
             { 
                 label3.Text = "Tebrikler! Sayıyı buldun!";
                 --a;
