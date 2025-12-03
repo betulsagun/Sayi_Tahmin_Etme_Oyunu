@@ -43,13 +43,13 @@ namespace Sayi_Tahmin_Etme_Oyunu
         {
             int int_tahmin = Convert.ToInt32(tahmin_textBox.Text);
 
-            if (a == 0)
+            if (a == 0 && int_tahmin !=sayi)
             {
                 t--;
                 MessageBox.Show($"Tahmin hakkınız bitti, oyun sona erdi.\nBilgisayarın tuttuğu sayı : {sayi}");
             }
 
-            else if ((int_tahmin > 100 || int_tahmin < 0) && int_tahmin!=sayi)
+            else if (int_tahmin > 100 || int_tahmin < 0)
                 label3.Text = "Lütfen 0 ile 100 arasında bir sayı girin!";
 
             else if ((int_tahmin <= 100 || int_tahmin >= 0 ) && int_tahmin != sayi && a > 0)
